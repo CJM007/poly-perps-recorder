@@ -1,0 +1,25 @@
+name: deribit
+on:
+  schedule:
+    - cron: "20 * * * *"       # hourly; the first run backfills DVOL history from 2021-03-24
+  workflow_dispatch:
+concurrency:
+  group: deribit
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests
+      - run: python deribit.py --out deribit
+      - name: Push
+        run: |
+          git config user.name "recorder"; git config user.email "recorder@users.noreply.github.com"
+          git add deribit; git commit -qm "deribit $(date -u +%Y-%m-%dT%H:%M)" || exit 0
+          for i in 1 2 3; do git push -q && exit 0; git pull --rebase -q -X theirs; done; exit 1
