@@ -1,0 +1,25 @@
+name: xvenue
+on:
+  schedule:
+    - cron: "40 * * * *"       # hourly cross-venue snapshot (Hyperliquid, OKX)
+  workflow_dispatch:
+concurrency:
+  group: xvenue
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests
+      - run: python xvenue.py --out xvenue
+      - name: Push
+        run: |
+          git config user.name "recorder"; git config user.email "recorder@users.noreply.github.com"
+          git add xvenue; git commit -qm "xvenue $(date -u +%Y-%m-%dT%H:%M)" || exit 0
+          for i in 1 2 3; do git push -q && exit 0; git pull --rebase -q -X theirs; done; exit 1
