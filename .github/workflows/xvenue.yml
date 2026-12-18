@@ -1,7 +1,6 @@
 name: xvenue
 on:
-  schedule:
-    - cron: "40 * * * *"       # hourly cross-venue snapshot (Hyperliquid, OKX)
+  # scheduled runs moved into the record job (record.yml) so that one writer owns the data folder; manual runs still work
   workflow_dispatch:
 concurrency:
   group: xvenue

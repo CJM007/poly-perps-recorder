@@ -8,11 +8,13 @@ concurrency:
   cancel-in-progress: false
 permissions:
   contents: read
+  actions: write
 jobs:
   run:
     runs-on: ubuntu-latest
     timeout-minutes: 355
     steps:
+      - run: echo "T0=$(date +%s)" >> "$GITHUB_ENV"
       - uses: actions/setup-python@v5
         with: { python-version: "3.13" }
       - name: Run
@@ -23,3 +25,10 @@ jobs:
           git clone -q --depth 30 "https://x-access-token:${T}@github.com/${R}.git" w >/dev/null 2>&1 || exit 1
           pip install -q -r w/forward/requirements.txt >/dev/null 2>&1
           cd w && python forward/loop.py
+      - name: Chain the next run
+        if: success() || failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ $(( $(date +%s) - T0 )) -lt 3600 ]; then sleep 900; fi
+          gh workflow run cycle.yml -R "${{ github.repository }}" || echo "chain dispatch failed"

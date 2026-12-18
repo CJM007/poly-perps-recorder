@@ -1,7 +1,6 @@
 name: deribit
 on:
-  schedule:
-    - cron: "20 * * * *"       # hourly; the first run backfills DVOL history from 2021-03-24
+  # scheduled runs moved into the record job (record.yml) so that one writer owns the data folder; manual runs still work
   workflow_dispatch:
 concurrency:
   group: deribit

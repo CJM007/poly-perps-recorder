@@ -12,6 +12,7 @@ concurrency:
   cancel-in-progress: false
 permissions:
   contents: write
+  actions: write            # lets the job start its own successor (workflow_dispatch with the job token)
 jobs:
   record:
     runs-on: ubuntu-latest
@@ -22,12 +23,26 @@ jobs:
         with: { python-version: "3.12" }
       - run: pip install requests
       - name: Record and push data periodically
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          MIN="${{ github.event.inputs.minutes || '340' }}"
+          MIN="${{ github.event.inputs.minutes || '340' }}"; T0=$(date +%s)
           git config user.name "recorder"; git config user.email "recorder@users.noreply.github.com"
           python record.py --out data --every 300 --duration "$MIN" &
           PID=$!
-          save() { git add data; git commit -qm "data $(date -u +%Y-%m-%dT%H:%M)" || return 0; for n in 1 2 3 4; do git push -q origin HEAD:main && return 0; git rebase --abort 2>/dev/null || true; git fetch -q origin main && git rebase -q origin/main || { git rebase --abort 2>/dev/null || true; git reset -q --soft origin/main && git commit -qm "data $(date -u +%Y-%m-%dT%H:%M) (reapplied)" || true; }; sleep 5; done; echo "save: push failed after retries"; }
-          while kill -0 $PID 2>/dev/null; do for i in $(seq 1 30); do kill -0 $PID 2>/dev/null || break; sleep 60; done; save; done
+          save() { git add data deribit xvenue; git commit -qm "data $(date -u +%Y-%m-%dT%H:%M)" || return 0; for n in 1 2 3 4; do git push -q origin HEAD:main && return 0; git rebase --abort 2>/dev/null || true; git fetch -q origin main && git rebase -q origin/main || { git rebase --abort 2>/dev/null || true; git reset -q --soft origin/main && git commit -qm "data $(date -u +%Y-%m-%dT%H:%M) (reapplied)" || true; }; sleep 5; done; echo "save: push failed after retries"; }
+          K=0
+          while kill -0 $PID 2>/dev/null; do
+            for i in $(seq 1 30); do kill -0 $PID 2>/dev/null || break; sleep 60; done
+            K=$((K+1))
+            # hourly Deribit and cross-venue snapshots run inside this job (GitHub's own hourly schedules fire only every few hours); the record job is their only writer
+            if [ $((K % 2)) -eq 0 ]; then python deribit.py --out deribit >/dev/null 2>&1 || true; python xvenue.py --out xvenue >/dev/null 2>&1 || true; fi
+            save
+          done
           wait $PID || true
           save
+          # chain: start the next recording run now (it queues behind this one); a run that died within an hour waits 15 minutes first so a failure cannot loop tightly. Smoke tests do not chain.
+          if [ "$MIN" = "340" ]; then
+            if [ $(( $(date +%s) - T0 )) -lt 3600 ]; then sleep 900; fi
+            gh workflow run record.yml -R "${{ github.repository }}" || echo "chain dispatch failed"
+          fi
