@@ -30,7 +30,20 @@ jobs:
           git config user.name "recorder"; git config user.email "recorder@users.noreply.github.com"
           python record.py --out data --every 300 --duration "$MIN" &
           PID=$!
-          save() { git add data deribit xvenue; git commit -qm "data $(date -u +%Y-%m-%dT%H:%M)" || return 0; for n in 1 2 3 4; do git push -q origin HEAD:main && return 0; git rebase --abort 2>/dev/null || true; git fetch -q origin main && git rebase -q origin/main || { git rebase --abort 2>/dev/null || true; git reset -q --soft origin/main && git commit -qm "data $(date -u +%Y-%m-%dT%H:%M) (reapplied)" || true; }; sleep 5; done; echo "save: push failed after retries"; }
+          save() {
+            git add data deribit xvenue; git commit -qm "data $(date -u +%Y-%m-%dT%H:%M)" || return 0
+            for n in 1 2 3 4 5; do
+              git push -q origin HEAD:main && return 0
+              git fetch -q origin main
+              if git rebase --autostash -q origin/main 2>/dev/null; then continue; fi
+              git rebase --abort 2>/dev/null || true
+              # fallback: take the remote tree and lay only our data folders on top of it (never touches .github or any other file)
+              rm -rf /tmp/keep; mkdir -p /tmp/keep; cp -r data deribit xvenue /tmp/keep/ 2>/dev/null || true
+              git reset -q --hard origin/main; cp -r /tmp/keep/. . ; git add data deribit xvenue; git commit -qm "data $(date -u +%Y-%m-%dT%H:%M) (reapplied)" || true
+              sleep 5
+            done
+            echo "save: push failed after retries"
+          }
           K=0
           while kill -0 $PID 2>/dev/null; do
             for i in $(seq 1 30); do kill -0 $PID 2>/dev/null || break; sleep 60; done
