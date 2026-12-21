@@ -1,0 +1,32 @@
+name: stocks_longhist2
+# One-off, manual only: second data pull (real intraday bars, daily OHLCV, macro, earnings dates) into stocks_longhist2/. No schedule, no chaining.
+on:
+  workflow_dispatch:
+concurrency:
+  group: stocks_longhist2
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install yfinance pandas requests
+      - name: Download
+        run: python stocks_longhist2.py --out stocks_longhist2
+      - name: Push
+        if: always()
+        run: |
+          git config user.name "recorder"; git config user.email "recorder@users.noreply.github.com"
+          git add stocks_longhist2; git commit -qm "stocks longhist2 $(date -u +%Y-%m-%dT%H:%M)" || exit 0
+          for n in 1 2 3 4 5; do
+            git push -q origin HEAD:main && exit 0
+            git fetch -q origin main
+            git rebase --autostash -q origin/main 2>/dev/null || { git rebase --abort 2>/dev/null || true; rm -rf /tmp/keep; mkdir -p /tmp/keep; cp -r stocks_longhist2 /tmp/keep/; git reset -q --hard origin/main; cp -r /tmp/keep/. .; git add stocks_longhist2; git commit -qm "stocks longhist2 (reapplied)" || true; }
+            sleep 5
+          done
+          echo "push failed"; exit 1
