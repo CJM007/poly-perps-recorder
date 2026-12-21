@@ -1,0 +1,46 @@
+name: stocks_history
+# One-off, manual only: downloads Polymarket history for the stock markets into stocks_history/. No schedule, no chaining.
+on:
+  workflow_dispatch:
+    inputs:
+      start:
+        description: "UTC start date"
+        default: "2026-04-01"
+concurrency:
+  group: stocks_history
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  history:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests
+      - name: Download and push periodically
+        run: |
+          git config user.name "recorder"; git config user.email "recorder@users.noreply.github.com"
+          python stocks_history.py --out stocks_history --start "${{ github.event.inputs.start || '2026-04-01' }}" --budget 600 &
+          PID=$!
+          save() {
+            git add stocks_history ':(exclude)*.tmp'; git commit -qm "stocks history $(date -u +%Y-%m-%dT%H:%M)" || return 0
+            for n in 1 2 3 4 5; do
+              git push -q origin HEAD:main && return 0
+              git fetch -q origin main
+              if git rebase --autostash -q origin/main 2>/dev/null; then continue; fi
+              git rebase --abort 2>/dev/null || true
+              rm -rf /tmp/keep; mkdir -p /tmp/keep; cp -r stocks_history /tmp/keep/ 2>/dev/null || true
+              git reset -q --hard origin/main; cp -r /tmp/keep/. . ; git add stocks_history; git commit -qm "stocks history $(date -u +%Y-%m-%dT%H:%M) (reapplied)" || true
+              sleep 5
+            done
+            echo "save: push failed after retries"
+          }
+          while kill -0 $PID 2>/dev/null; do
+            for i in $(seq 1 20); do kill -0 $PID 2>/dev/null || break; sleep 60; done
+            save
+          done
+          wait $PID || true
+          save
