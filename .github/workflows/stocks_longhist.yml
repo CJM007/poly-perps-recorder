@@ -1,0 +1,35 @@
+name: stocks_longhist
+# One-off, manual only: long daily history of real US stocks (S&P 500 + Polymarket stocks) into stocks_longhist/. No schedule, no chaining.
+on:
+  workflow_dispatch:
+    inputs:
+      start:
+        description: "start date"
+        default: "1999-01-01"
+concurrency:
+  group: stocks_longhist
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  longhist:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install yfinance pandas requests
+      - name: Download
+        run: python stocks_longhist.py --out stocks_longhist --start "${{ github.event.inputs.start || '1999-01-01' }}"
+      - name: Push
+        run: |
+          git config user.name "recorder"; git config user.email "recorder@users.noreply.github.com"
+          git add stocks_longhist; git commit -qm "stocks longhist $(date -u +%Y-%m-%dT%H:%M)" || exit 0
+          for n in 1 2 3 4 5; do
+            git push -q origin HEAD:main && exit 0
+            git fetch -q origin main
+            git rebase --autostash -q origin/main 2>/dev/null || { git rebase --abort 2>/dev/null || true; rm -rf /tmp/keep; mkdir -p /tmp/keep; cp -r stocks_longhist /tmp/keep/; git reset -q --hard origin/main; cp -r /tmp/keep/. .; git add stocks_longhist; git commit -qm "stocks longhist (reapplied)" || true; }
+            sleep 5
+          done
+          echo "push failed after retries"; exit 1
