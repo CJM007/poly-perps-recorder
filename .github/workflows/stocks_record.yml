@@ -1,0 +1,59 @@
+name: stocks_record
+on:
+  schedule:
+    - cron: "37 */3 * * *"      # every 3 hours; runs queue behind each other (one pending at most), so coverage is near-continuous
+  workflow_dispatch:
+    inputs:
+      minutes:
+        description: "minutes to record (use 3 for a smoke test)"
+        default: "340"
+concurrency:
+  group: stocks_record
+  cancel-in-progress: false
+permissions:
+  contents: write
+  actions: write            # lets the job start its own successor (workflow_dispatch with the job token)
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests
+      - name: Record and push data periodically
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          MIN="${{ github.event.inputs.minutes || '340' }}"; T0=$(date +%s)
+          git config user.name "recorder"; git config user.email "recorder@users.noreply.github.com"
+          python stocks_record.py --out stocks_data --every 300 --duration "$MIN" &
+          PID=$!
+          save() {
+            git add stocks_data; git commit -qm "stocks data $(date -u +%Y-%m-%dT%H:%M)" || return 0
+            for n in 1 2 3 4 5; do
+              git push -q origin HEAD:main && return 0
+              git fetch -q origin main
+              if git rebase --autostash -q origin/main 2>/dev/null; then continue; fi
+              git rebase --abort 2>/dev/null || true
+              # fallback: take the remote tree and lay only our data folders on top of it (never touches .github or any other file)
+              rm -rf /tmp/keep; mkdir -p /tmp/keep; cp -r stocks_data /tmp/keep/ 2>/dev/null || true
+              git reset -q --hard origin/main; cp -r /tmp/keep/. . ; git add stocks_data; git commit -qm "stocks data $(date -u +%Y-%m-%dT%H:%M) (reapplied)" || true
+              sleep 5
+            done
+            echo "save: push failed after retries"
+          }
+          K=0
+          while kill -0 $PID 2>/dev/null; do
+            for i in $(seq 1 30); do kill -0 $PID 2>/dev/null || break; sleep 60; done
+            K=$((K+1))
+            save
+          done
+          wait $PID || true
+          save
+          # chain: start the next recording run now (it queues behind this one); a run that died within an hour waits 15 minutes first so a failure cannot loop tightly. Smoke tests do not chain.
+          if [ "$MIN" = "340" ]; then
+            if [ $(( $(date +%s) - T0 )) -lt 3600 ]; then sleep 900; fi
+            gh workflow run stocks_record.yml -R "${{ github.repository }}" || echo "chain dispatch failed"
+          fi
