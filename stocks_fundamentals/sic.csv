@@ -1,0 +1,515 @@
+ticker,cik,sic,sic_desc,filer_category,fye,exchanges
+A,1090872,3826,Laboratory Analytical Instruments,Large accelerated filer,1031,NYSE
+AAPL,320193,3571,Electronic Computers,Large accelerated filer,0925,Nasdaq
+ABBV,1551152,2834,Pharmaceutical Preparations,Large accelerated filer,1231,NYSE
+ABNB,1559720,7340,Services-To Dwellings & Other Buildings,Large accelerated filer,1231,Nasdaq
+ABT,1800,2834,Pharmaceutical Preparations,Large accelerated filer,1231,NYSE
+ACGL,947484,6331,"Fire, Marine & Casualty Insurance",Large accelerated filer,1231,"Nasdaq,Nasdaq,Nasdaq"
+ACN,1467373,7389,"Services-Business Services, NEC",Large accelerated filer,0831,NYSE
+ADBE,796343,7372,Services-Prepackaged Software,Large accelerated filer,1127,Nasdaq
+ADI,6281,3674,Semiconductors & Related Devices,Large accelerated filer,1031,Nasdaq
+ADM,7084,2070,Fats & Oils,Large accelerated filer,1231,NYSE
+ADP,8670,7374,Services-Computer Processing & Data Preparation,Large accelerated filer,0630,Nasdaq
+ADSK,769397,7372,Services-Prepackaged Software,Large accelerated filer,0131,Nasdaq
+AEE,1002910,4931,Electric & Other Services Combined,Large accelerated filer,1231,NYSE
+AEP,4904,4911,Electric Services,Large accelerated filer,1231,Nasdaq
+AFL,4977,6321,Accident & Health Insurance,Large accelerated filer,1231,NYSE
+AIG,5272,6331,"Fire, Marine & Casualty Insurance",Large accelerated filer,1231,NYSE
+AIZ,1267238,6399,"Insurance Carriers, NEC",Large accelerated filer,1231,"NYSE,NYSE"
+AJG,354190,6411,"Insurance Agents, Brokers & Service",Large accelerated filer,1231,NYSE
+AKAM,1086222,7389,"Services-Business Services, NEC",Large accelerated filer,1231,Nasdaq
+ALB,915913,2821,"Plastic Materials, Synth Resins & Nonvulcan Elastomers",Large accelerated filer,1231,"NYSE,NYSE"
+ALGN,1097149,3842,"Orthopedic, Prosthetic & Surgical Appliances & Supplies",Large accelerated filer,1231,Nasdaq
+ALL,899051,6331,"Fire, Marine & Casualty Insurance",Large accelerated filer,1231,"NYSE,NYSE,NYSE,NYSE,NYSE"
+ALLE,1579241,7381,"Services-Detective, Guard & Armored Car Services",Large accelerated filer,1231,NYSE
+AMAT,6951,3674,Semiconductors & Related Devices,Large accelerated filer,1026,Nasdaq
+AMCR,1748790,3990,Miscellaneous Manufacturing Industries,Large accelerated filer,1231,"NYSE,OTC"
+AMD,2488,3674,Semiconductors & Related Devices,Large accelerated filer,1226,Nasdaq
+AME,1037868,3823,"Industrial Instruments For Measurement, Display, and Control",Large accelerated filer,1231,NYSE
+AMGN,318154,2836,"Biological Products, (No Diagnostic Substances)",Large accelerated filer,1231,Nasdaq
+AMP,820027,6282,Investment Advice,Large accelerated filer,1231,NYSE
+AMT,1053507,6798,Real Estate Investment Trusts,Large accelerated filer,1231,NYSE
+AMZN,1018724,5961,Retail-Catalog & Mail-Order Houses,Large accelerated filer,1231,Nasdaq
+ANET,1596532,3576,Computer Communications Equipment,Large accelerated filer,1231,NYSE
+AON,315293,6411,"Insurance Agents, Brokers & Service",Large accelerated filer,1231,NYSE
+AOS,91142,3630,Household Appliances,Large accelerated filer,1231,NYSE
+APA,1841666,1311,Crude Petroleum & Natural Gas,Large accelerated filer,1231,Nasdaq
+APD,2969,2810,Industrial Inorganic Chemicals,Large accelerated filer,0930,NYSE
+APH,820313,3678,Electronic Connectors,Large accelerated filer,1231,NYSE
+APO,1858681,6282,Investment Advice,Large accelerated filer,1231,"NYSE,NYSE"
+APP,1751008,7370,"Services-Computer Programming, Data Processing, Etc.",Large accelerated filer,1231,Nasdaq
+APTV,1521332,3714,Motor Vehicle Parts & Accessories,Large accelerated filer,1231,NYSE
+ARE,1035443,6798,Real Estate Investment Trusts,Large accelerated filer,1231,NYSE
+ARES,1176948,6282,Investment Advice,Large accelerated filer,1231,"NYSE,NYSE"
+ARM,1973239,3674,Semiconductors & Related Devices,Large accelerated filer,0331,Nasdaq
+ASML,937966,3559,"Special Industry Machinery, NEC",Large accelerated filer,1231,"Nasdaq,OTC"
+ATO,731802,4924,Natural Gas Distribution,Large accelerated filer,0930,NYSE
+AVGO,1730168,3674,Semiconductors & Related Devices,Large accelerated filer,1101,Nasdaq
+AVY,8818,2670,Converted Paper & Paperboard Prods (No Contaners/Boxes),Large accelerated filer,1231,NYSE
+AWK,1410636,4941,Water Supply,Large accelerated filer,1231,NYSE
+AXON,1069183,3480,"Ordnance & Accessories, (No Vehicles/Guided Missiles)",Large accelerated filer,1231,Nasdaq
+AXP,4962,6199,Finance Services,Large accelerated filer,1231,NYSE
+AZO,866787,5531,Retail-Auto & Home Supply Stores,Large accelerated filer,0828,NYSE
+BA,12927,3721,Aircraft,Large accelerated filer,1231,"NYSE,NYSE"
+BABA,1577552,7389,"Services-Business Services, NEC",Large accelerated filer,,"NYSE,OTC,OTC"
+BAC,70858,6021,National Commercial Banks,Large accelerated filer,1231,"NYSE,NYSE,NYSE,NYSE,NYSE,NYSE,NYSE,NYSE,NYSE,NYSE,NYSE,NYSE,NYSE,OTC,NYSE,NYSE,NYSE"
+BALL,9389,3411,Metal Cans,Large accelerated filer,1231,NYSE
+BAX,10456,3841,Surgical & Medical Instruments & Apparatus,Large accelerated filer,1231,NYSE
+BBY,764478,5731,"Retail-Radio, Tv & Consumer Electronics Stores",Large accelerated filer,0130,NYSE
+BDX,10795,3841,Surgical & Medical Instruments & Apparatus,Large accelerated filer,0930,NYSE
+BE,1664703,3620,Electrical Industrial Apparatus,Large accelerated filer,1231,NYSE
+BEN,38777,6282,Investment Advice,Large accelerated filer,0930,NYSE
+BF-B,14693,2080,Beverages,Large accelerated filer,0430,"NYSE,NYSE"
+BG,1996862,2070,Fats & Oils,Large accelerated filer,1231,NYSE
+BIIB,875045,2836,"Biological Products, (No Diagnostic Substances)",Large accelerated filer,1231,Nasdaq
+BKNG,1075531,4700,Transportation Services,Large accelerated filer,1231,Nasdaq
+BKR,1701605,3533,Oil & Gas Field Machinery & Equipment,Large accelerated filer,1231,Nasdaq
+BLK,2012383,6211,"Security Brokers, Dealers & Flotation Companies",Large accelerated filer,1231,NYSE
+BMY,14272,2834,Pharmaceutical Preparations,Large accelerated filer,1231,"NYSE,NYSE"
+BNY,1390777,6022,State Commercial Banks,Large accelerated filer,1231,"NYSE,NYSE"
+BR,1383312,7389,"Services-Business Services, NEC",Large accelerated filer,0630,NYSE
+BRK-B,1067983,6331,"Fire, Marine & Casualty Insurance",Large accelerated filer,1231,"NYSE,NYSE"
+BRO,79282,6411,"Insurance Agents, Brokers & Service",Large accelerated filer,0119,NYSE
+BSX,885725,3841,Surgical & Medical Instruments & Apparatus,Large accelerated filer,1231,NYSE
+BX,1393818,6282,Investment Advice,Large accelerated filer,1231,NYSE
+BXP,1037540,6798,Real Estate Investment Trusts,Large accelerated filer,1231,NYSE
+C,831001,6021,National Commercial Banks,Large accelerated filer,1231,"NYSE,NYSE,NYSE,NYSE,NYSE"
+CAH,721371,5122,"Wholesale-Drugs, Proprietaries & Druggists' Sundries",Large accelerated filer,0630,NYSE
+CARR,1783180,3585,Air-Cond & Warm Air Heatg Equip & Comm & Indl Refrig Equip,Large accelerated filer,1231,NYSE
+CASY,726958,5500,Retail-Auto Dealers & Gasoline Stations,Large accelerated filer,0430,Nasdaq
+CAT,18230,3531,Construction Machinery & Equip,Large accelerated filer,1231,NYSE
+CB,896159,6331,"Fire, Marine & Casualty Insurance",Large accelerated filer,1231,NYSE
+CBOE,1374310,6200,"Security & Commodity Brokers, Dealers, Exchanges & Services",Large accelerated filer,1231,CBOE
+CBRE,1138118,6500,Real Estate,Large accelerated filer,1231,NYSE
+CCI,1051470,6798,Real Estate Investment Trusts,Large accelerated filer,1231,NYSE
+CCL,815097,4400,Water Transportation,Large accelerated filer,1130,NYSE
+CDNS,813672,7372,Services-Prepackaged Software,Large accelerated filer,1231,Nasdaq
+CDW,1402057,5961,Retail-Catalog & Mail-Order Houses,Large accelerated filer,1231,Nasdaq
+CEG,1868275,4911,Electric Services,Large accelerated filer,1231,Nasdaq
+CF,1324404,2870,Agricultural Chemicals,Large accelerated filer,1231,NYSE
+CFG,759944,6022,State Commercial Banks,Large accelerated filer,1231,"NYSE,NYSE,NYSE,NYSE"
+CHD,313927,2840,"Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics",Large accelerated filer,1231,NYSE
+CHRW,1043277,4731,Arrangement of  Transportation of  Freight & Cargo,Large accelerated filer,1231,Nasdaq
+CHTR,1091667,4841,Cable & Other Pay Television Services,Large accelerated filer,1231,"Nasdaq,Nasdaq"
+CI,1739940,6324,Hospital & Medical Service Plans,Large accelerated filer,1231,NYSE
+CIEN,936395,3661,Telephone & Telegraph Apparatus,Large accelerated filer,1031,NYSE
+CINF,20286,6331,"Fire, Marine & Casualty Insurance",Large accelerated filer,1231,Nasdaq
+CL,21665,2844,"Perfumes, Cosmetics & Other Toilet Preparations",Large accelerated filer,1231,NYSE
+CLX,21076,2842,"Specialty Cleaning, Polishing and Sanitation Preparations",Large accelerated filer,0630,NYSE
+CMCSA,1166691,4841,Cable & Other Pay Television Services,Large accelerated filer,1231,"Nasdaq,NYSE"
+CME,1156375,6200,"Security & Commodity Brokers, Dealers, Exchanges & Services",Large accelerated filer,1231,Nasdaq
+CMG,1058090,5812,Retail-Eating  Places,Large accelerated filer,1231,NYSE
+CMI,26172,3510,Engines & Turbines,Large accelerated filer,1231,NYSE
+CMS,811156,4931,Electric & Other Services Combined,Large accelerated filer,1231,"NYSE,NYSE,NYSE,NYSE,NYSE"
+CNC,1071739,6324,Hospital & Medical Service Plans,Large accelerated filer,1231,NYSE
+CNP,1130310,4911,Electric Services,Large accelerated filer,1231,NYSE
+COF,927628,6021,National Commercial Banks,Large accelerated filer,1231,"NYSE,NYSE,NYSE,NYSE,NYSE,NYSE"
+COHR,820318,3827,Optical Instruments & Lenses,Large accelerated filer,0630,NYSE
+COIN,1679788,6199,Finance Services,Large accelerated filer,1231,Nasdaq
+COO,711404,3851,Ophthalmic Goods,Large accelerated filer,1031,Nasdaq
+COP,1163165,2911,Petroleum Refining,Large accelerated filer,1231,NYSE
+COR,1140859,5122,"Wholesale-Drugs, Proprietaries & Druggists' Sundries",Large accelerated filer,0930,NYSE
+COST,909832,5331,Retail-Variety Stores,Large accelerated filer,0830,Nasdaq
+CPAY,1175454,7389,"Services-Business Services, NEC",Large accelerated filer,1231,NYSE
+CPRT,900075,5500,Retail-Auto Dealers & Gasoline Stations,Large accelerated filer,0731,Nasdaq
+CPT,906345,6798,Real Estate Investment Trusts,Large accelerated filer,1231,NYSE
+CRCL,1876042,6199,Finance Services,Non-accelerated filer,1231,NYSE
+CRH,849395,3241,"Cement, Hydraulic",Large accelerated filer,1231,NYSE
+CRL,1100682,8731,Services-Commercial Physical & Biological Research,Large accelerated filer,1227,NYSE
+CRM,1108524,7372,Services-Prepackaged Software,Large accelerated filer,0131,NYSE
+CRWD,1535527,7372,Services-Prepackaged Software,Large accelerated filer,0131,Nasdaq
+CRWV,1769628,7372,Services-Prepackaged Software,Non-accelerated filer,1231,Nasdaq
+CSCO,858877,3576,Computer Communications Equipment,Large accelerated filer,0731,Nasdaq
+CSGP,1057352,7389,"Services-Business Services, NEC",Large accelerated filer,1231,Nasdaq
+CSX,277948,4011,"Railroads, Line-Haul Operating",Large accelerated filer,1231,Nasdaq
+CTAS,723254,2320,"Men's & Boys' Furnishgs, Work Clothg, & Allied Garments",Large accelerated filer,0531,Nasdaq
+CTSH,1058290,7371,Services-Computer Programming Services,Large accelerated filer,1231,Nasdaq
+CVNA,1690820,5500,Retail-Auto Dealers & Gasoline Stations,Large accelerated filer,1231,NYSE
+CVS,64803,5912,Retail-Drug Stores and Proprietary Stores,Large accelerated filer,1231,NYSE
+CVX,93410,2911,Petroleum Refining,Large accelerated filer,1231,NYSE
+D,715957,4911,Electric Services,Large accelerated filer,1231,NYSE
+DAL,27904,4512,"Air Transportation, Scheduled",Large accelerated filer,1231,NYSE
+DASH,1792789,7389,"Services-Business Services, NEC",Large accelerated filer,1231,Nasdaq
+DD,1666700,2821,"Plastic Materials, Synth Resins & Nonvulcan Elastomers",Large accelerated filer,1231,NYSE
+DDOG,1561550,7372,Services-Prepackaged Software,Large accelerated filer,1231,Nasdaq
+DE,315189,3523,Farm Machinery & Equipment,Large accelerated filer,1101,NYSE
+DECK,910521,3021,Rubber & Plastics Footwear,Large accelerated filer,0331,NYSE
+DELL,1571996,3571,Electronic Computers,Large accelerated filer,0129,NYSE
+DG,29534,5331,Retail-Variety Stores,Large accelerated filer,0129,NYSE
+DGX,1022079,8071,Services-Medical Laboratories,Large accelerated filer,1231,NYSE
+DHI,882184,1531,Operative Builders,Large accelerated filer,0930,NYSE
+DHR,313616,3823,"Industrial Instruments For Measurement, Display, and Control",Large accelerated filer,1231,NYSE
+DIS,1744489,7990,Services-Miscellaneous Amusement & Recreation,Large accelerated filer,1003,NYSE
+DLR,1297996,6798,Real Estate Investment Trusts,Large accelerated filer,1231,"NYSE,NYSE,NYSE,NYSE"
+DLTR,935703,5331,Retail-Variety Stores,Large accelerated filer,0130,Nasdaq
+DOC,765880,6798,Real Estate Investment Trusts,Large accelerated filer,1231,NYSE
+DOV,29905,3530,"Construction, Mining & Materials Handling Machinery & Equip",Large accelerated filer,1231,NYSE
+DOW,1751788,2821,"Plastic Materials, Synth Resins & Nonvulcan Elastomers",Large accelerated filer,1231,NYSE
+DPZ,1286681,5140,Wholesale-Groceries & Related Products,Large accelerated filer,0102,Nasdaq
+DRI,940944,5812,Retail-Eating  Places,Large accelerated filer,0530,NYSE
+DTE,936340,4911,Electric Services,Large accelerated filer,1231,"NYSE,NYSE,NYSE,NYSE,NYSE"
+DUK,1326160,4931,Electric & Other Services Combined,Large accelerated filer,1231,"NYSE,NYSE,NYSE,NYSE"
+DVA,927066,8090,"Services-Misc Health & Allied Services, NEC",Large accelerated filer,1231,NYSE
+DVN,1090012,1311,Crude Petroleum & Natural Gas,Large accelerated filer,1231,NYSE
+DXCM,1093557,3841,Surgical & Medical Instruments & Apparatus,Large accelerated filer,1231,Nasdaq
+EBAY,1065088,7389,"Services-Business Services, NEC",Large accelerated filer,1231,Nasdaq
+ECHO,1415404,4899,"Communications Services, NEC",Large accelerated filer,1231,Nasdaq
+ECL,31462,2840,"Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics",Large accelerated filer,1231,NYSE
+ED,1047862,4931,Electric & Other Services Combined,Large accelerated filer,1231,NYSE
+EFX,33185,7320,"Services-Consumer Credit Reporting, Collection Agencies",Large accelerated filer,1231,NYSE
+EG,1095073,6331,"Fire, Marine & Casualty Insurance",Large accelerated filer,1231,NYSE
+EIX,827052,4911,Electric Services,Large accelerated filer,1231,NYSE
+EL,1001250,2844,"Perfumes, Cosmetics & Other Toilet Preparations",Large accelerated filer,0630,NYSE
+ELV,1156039,6324,Hospital & Medical Service Plans,Large accelerated filer,1231,NYSE
+EME,105634,1731,Electrical Work,Large accelerated filer,1231,NYSE
+EMR,32604,3600,Electronic & Other Electrical Equipment (No Computer Equip),Large accelerated filer,0930,NYSE
+EOG,821189,1311,Crude Petroleum & Natural Gas,Large accelerated filer,1231,NYSE
+EQIX,1101239,6798,Real Estate Investment Trusts,Large accelerated filer,1231,Nasdaq
+EQT,33213,1311,Crude Petroleum & Natural Gas,Large accelerated filer,1231,NYSE
+ERIE,922621,6411,"Insurance Agents, Brokers & Service",Large accelerated filer,1231,Nasdaq
+ES,72741,4911,Electric Services,Large accelerated filer,1231,NYSE
+ESS,920522,6798,Real Estate Investment Trusts,Large accelerated filer,1231,NYSE
+ETN,1551182,3590,Misc Industrial & Commercial Machinery & Equipment,Large accelerated filer,1231,NYSE
+ETR,65984,4911,Electric Services,Large accelerated filer,1231,NYSE
+EVRG,1711269,4931,Electric & Other Services Combined,Large accelerated filer,1231,Nasdaq
+EW,1099800,3842,"Orthopedic, Prosthetic & Surgical Appliances & Supplies",Large accelerated filer,1231,NYSE
+EXC,1109357,4931,Electric & Other Services Combined,Large accelerated filer,1231,Nasdaq
+EXE,895126,1311,Crude Petroleum & Natural Gas,Large accelerated filer,1231,Nasdaq
+EXPD,746515,4731,Arrangement of  Transportation of  Freight & Cargo,Large accelerated filer,1231,NYSE
+EXPE,1324424,4700,Transportation Services,Large accelerated filer,1231,Nasdaq
+EXR,1289490,6798,Real Estate Investment Trusts,Large accelerated filer,1231,NYSE
+F,37996,3711,Motor Vehicles & Passenger Car Bodies,Large accelerated filer,1231,"NYSE,NYSE,NYSE,NYSE"
+FANG,1539838,1311,Crude Petroleum & Natural Gas,Large accelerated filer,1231,Nasdaq
+FAST,815556,5200,"Retail-Building Materials, Hardware, Garden Supply",Large accelerated filer,1231,Nasdaq
+FCX,831259,1000,Metal Mining,Large accelerated filer,1231,NYSE
+FDS,1013237,7370,"Services-Computer Programming, Data Processing, Etc.",Large accelerated filer,0831,NYSE
+FDX,1048911,4513,Air Courier Services,Large accelerated filer,0531,NYSE
+FDXF,2082247,4513,Air Courier Services,Non-accelerated filer,0531,NYSE
+FE,1031296,4911,Electric Services,Large accelerated filer,1231,NYSE
+FERG,2011641,5070,Wholesale-Hardware & Plumbing & Heating Equipment & Supplies,Large accelerated filer,1231,NYSE
+FFIV,1048695,3576,Computer Communications Equipment,Large accelerated filer,0930,Nasdaq
+FICO,814547,7389,"Services-Business Services, NEC",Large accelerated filer,0930,NYSE
+FIS,1136893,7389,"Services-Business Services, NEC",Large accelerated filer,1231,NYSE
+FISV,798354,7389,"Services-Business Services, NEC",Large accelerated filer,1231,Nasdaq
+FITB,35527,6022,State Commercial Banks,Large accelerated filer,1231,"NYSE,NYSE,NYSE,NYSE,NYSE"
+FIX,1035983,1731,Electrical Work,Large accelerated filer,1231,NYSE
+FLEX,866374,3672,Printed Circuit Boards,Large accelerated filer,0331,Nasdaq
+FOX,1754301,4833,Television Broadcasting Stations,Large accelerated filer,0630,"Nasdaq,Nasdaq"
+FOXA,1754301,4833,Television Broadcasting Stations,Large accelerated filer,0630,"Nasdaq,Nasdaq"
+FRT,34903,6798,Real Estate Investment Trusts,Large accelerated filer,1231,"NYSE,NYSE"
+FSLR,1274494,3674,Semiconductors & Related Devices,Large accelerated filer,1231,Nasdaq
+FTNT,1262039,3577,"Computer Peripheral Equipment, NEC",Large accelerated filer,1231,Nasdaq
+FTV,1659166,3823,"Industrial Instruments For Measurement, Display, and Control",Large accelerated filer,1231,NYSE
+GD,40533,3730,Ship & Boat Building & Repairing,Large accelerated filer,1231,NYSE
+GDDY,1609711,7373,Services-Computer Integrated Systems Design,Large accelerated filer,1231,NYSE
+GE,40545,3600,Electronic & Other Electrical Equipment (No Computer Equip),Large accelerated filer,1231,NYSE
+GEHC,1932393,3844,X-Ray Apparatus & Tubes & Related Irradiation Apparatus,Large accelerated filer,1231,Nasdaq
+GEN,849399,7372,Services-Prepackaged Software,Large accelerated filer,0328,"Nasdaq,Nasdaq"
+GEV,1996810,3600,Electronic & Other Electrical Equipment (No Computer Equip),Large accelerated filer,1231,NYSE
+GILD,882095,2836,"Biological Products, (No Diagnostic Substances)",Large accelerated filer,1231,Nasdaq
+GIS,40704,2040,Grain Mill Products,Large accelerated filer,0530,NYSE
+GL,320335,6311,Life Insurance,Large accelerated filer,1231,"NYSE,NYSE"
+GLW,24741,3357,Drawing & Insulating of  Nonferrous Wire,Large accelerated filer,1231,NYSE
+GM,1467858,3711,Motor Vehicles & Passenger Car Bodies,Large accelerated filer,1231,Nasdaq
+GNRC,1474735,3621,Motors & Generators,Large accelerated filer,1231,NYSE
+GOOG,1652044,7370,"Services-Computer Programming, Data Processing, Etc.",Large accelerated filer,1231,"Nasdaq,Nasdaq,Nasdaq,Nasdaq"
+GOOGL,1652044,7370,"Services-Computer Programming, Data Processing, Etc.",Large accelerated filer,1231,"Nasdaq,Nasdaq,Nasdaq,Nasdaq"
+GPC,40987,5013,Wholesale-Motor Vehicle Supplies & New Parts,Large accelerated filer,1231,NYSE
+GPN,1123360,7389,"Services-Business Services, NEC",Large accelerated filer,1231,NYSE
+GRMN,1121788,3812,"Search, Detection, Navigation, Guidance, Aeronautical Sys",Large accelerated filer,1226,NYSE
+GS,886982,6211,"Security Brokers, Dealers & Flotation Companies",Large accelerated filer,1231,"NYSE,OTC,NYSE,NYSE,NYSE"
+GWW,277135,5000,Wholesale-Durable Goods,Large accelerated filer,1231,NYSE
+HAL,45012,1389,"Oil & Gas Field Services, NEC",Large accelerated filer,1231,NYSE
+HAS,46080,3944,"Games, Toys & Children's Vehicles (No Dolls & Bicycles)",Large accelerated filer,1227,Nasdaq
+HBAN,49196,6021,National Commercial Banks,Large accelerated filer,1231,"Nasdaq,Nasdaq,Nasdaq,Nasdaq,Nasdaq"
+HCA,860730,8062,"Services-General Medical & Surgical Hospitals, NEC",Large accelerated filer,1231,NYSE
+HD,354950,5211,Retail-Lumber & Other Building Materials Dealers,Large accelerated filer,0131,NYSE
+HIG,874766,6331,"Fire, Marine & Casualty Insurance",Large accelerated filer,1231,"NYSE,NYSE"
+HII,1501585,3730,Ship & Boat Building & Repairing,Large accelerated filer,1231,NYSE
+HLT,1585689,7011,Hotels & Motels,Large accelerated filer,1231,Nasdaq
+HON,773840,3724,Aircraft Engines & Engine Parts,Large accelerated filer,1231,Nasdaq
+HONA,2089271,3724,Aircraft Engines & Engine Parts,Non-accelerated filer,1231,Nasdaq
+HOOD,1783879,6211,"Security Brokers, Dealers & Flotation Companies",Large accelerated filer,1231,Nasdaq
+HPE,1645590,3570,Computer & office Equipment,Large accelerated filer,1031,"NYSE,NYSE"
+HPQ,47217,3570,Computer & office Equipment,Large accelerated filer,1031,NYSE
+HRL,48465,2011,Meat Packing Plants,Large accelerated filer,1025,NYSE
+HSIC,1000228,5047,"Wholesale-Medical, Dental & Hospital Equipment & Supplies",Large accelerated filer,1226,Nasdaq
+HST,1070750,6798,Real Estate Investment Trusts,Large accelerated filer,1231,Nasdaq
+HSY,47111,2060,Sugar & Confectionery Products,Large accelerated filer,1231,NYSE
+HUBB,48898,3670,Electronic Components & Accessories,Large accelerated filer,1231,NYSE
+HUM,49071,6324,Hospital & Medical Service Plans,Large accelerated filer,1231,NYSE
+HWM,4281,3350,Rolling Drawing & Extruding of  Nonferrous Metals,Large accelerated filer,1231,NYSE
+IBKR,1381197,6211,"Security Brokers, Dealers & Flotation Companies",Large accelerated filer,1231,Nasdaq
+IBM,51143,3570,Computer & office Equipment,Large accelerated filer,1231,NYSE
+ICE,1571949,6200,"Security & Commodity Brokers, Dealers, Exchanges & Services",Large accelerated filer,1231,NYSE
+IDXX,874716,2835,In Vitro & In Vivo Diagnostic Substances,Large accelerated filer,1231,Nasdaq
+IEX,832101,3561,Pumps & Pumping Equipment,Large accelerated filer,1231,NYSE
+IFF,51253,2860,Industrial Organic Chemicals,Large accelerated filer,1231,NYSE
+ILMN,1110803,3826,Laboratory Analytical Instruments,Large accelerated filer,0103,Nasdaq
+INCY,879169,8731,Services-Commercial Physical & Biological Research,Large accelerated filer,1231,Nasdaq
+INTC,50863,3674,Semiconductors & Related Devices,Large accelerated filer,1226,Nasdaq
+INTU,896878,7372,Services-Prepackaged Software,Large accelerated filer,0731,Nasdaq
+INVH,1687229,6510,Real Estate Operators (No Developers) & Lessors,Large accelerated filer,1231,NYSE
+IP,51434,2621,Paper Mills,Large accelerated filer,1231,"NYSE,OTC"
+IQV,1478242,8731,Services-Commercial Physical & Biological Research,Large accelerated filer,1231,NYSE
+IR,1699150,3560,General Industrial Machinery & Equipment,Large accelerated filer,1231,NYSE
+IRM,1020569,6798,Real Estate Investment Trusts,Large accelerated filer,1231,NYSE
+ISRG,1035267,3842,"Orthopedic, Prosthetic & Surgical Appliances & Supplies",Large accelerated filer,1231,Nasdaq
+IT,749251,8741,Services-Management Services,Large accelerated filer,1231,NYSE
+ITW,49826,3560,General Industrial Machinery & Equipment,Large accelerated filer,1231,NYSE
+IVZ,914208,6282,Investment Advice,Large accelerated filer,1231,NYSE
+J,52988,1600,Heavy Construction Other Than Bldg Const - Contractors,Large accelerated filer,1002,NYSE
+JBHT,728535,4213,Trucking (No Local),Large accelerated filer,1231,Nasdaq
+JBL,898293,3672,Printed Circuit Boards,Large accelerated filer,0831,NYSE
+JCI,833444,3585,Air-Cond & Warm Air Heatg Equip & Comm & Indl Refrig Equip,Large accelerated filer,0930,NYSE
+JKHY,779152,7373,Services-Computer Integrated Systems Design,Large accelerated filer,0630,Nasdaq
+JNJ,200406,2834,Pharmaceutical Preparations,Large accelerated filer,0103,NYSE
+JPM,19617,6021,National Commercial Banks,Large accelerated filer,1231,"NYSE,NYSE,NYSE,NYSE,NYSE,NYSE,NYSE,NYSE,NYSE"
+KDP,1418135,2080,Beverages,Large accelerated filer,1231,Nasdaq
+KEY,91576,6021,National Commercial Banks,Large accelerated filer,1231,"NYSE,NYSE,NYSE,NYSE,NYSE"
+KEYS,1601046,3823,"Industrial Instruments For Measurement, Display, and Control",Large accelerated filer,1031,NYSE
+KHC,1637459,2030,"Canned, Frozen & Preservd Fruit, Veg & Food Specialties",Large accelerated filer,1226,NYSE
+KIM,879101,6798,Real Estate Investment Trusts,Large accelerated filer,1231,"NYSE,NYSE,NYSE,NYSE"
+KKR,1404912,6282,Investment Advice,Large accelerated filer,1231,"NYSE,NYSE,NYSE,NYSE"
+KLAC,319201,3827,Optical Instruments & Lenses,Large accelerated filer,0630,Nasdaq
+KMB,55785,2670,Converted Paper & Paperboard Prods (No Contaners/Boxes),Large accelerated filer,1231,Nasdaq
+KMI,1506307,4922,Natural Gas Transmission,Large accelerated filer,1231,"NYSE,NYSE"
+KO,21344,2080,Beverages,Large accelerated filer,1231,NYSE
+KR,56873,5411,Retail-Grocery Stores,Large accelerated filer,0130,NYSE
+L,60086,6331,"Fire, Marine & Casualty Insurance",Large accelerated filer,1231,NYSE
+LDOS,1336920,7373,Services-Computer Integrated Systems Design,Large accelerated filer,0101,NYSE
+LEN,920760,1520,General Bldg Contractors - Residential Bldgs,Large accelerated filer,1130,"NYSE,NYSE"
+LH,920148,8071,Services-Medical Laboratories,Large accelerated filer,1231,NYSE
+LHX,202058,3812,"Search, Detection, Navigation, Guidance, Aeronautical Sys",Large accelerated filer,0102,NYSE
+LII,1069202,3585,Air-Cond & Warm Air Heatg Equip & Comm & Indl Refrig Equip,Large accelerated filer,1231,NYSE
+LIN,1707925,2810,Industrial Inorganic Chemicals,Large accelerated filer,1231,Nasdaq
+LITE,1633978,3669,"Communications Equipment, NEC",Large accelerated filer,0627,Nasdaq
+LLY,59478,2834,Pharmaceutical Preparations,Large accelerated filer,1231,NYSE
+LMT,936468,3760,Guided Missiles & Space Vehicles & Parts,Large accelerated filer,1231,NYSE
+LNT,352541,4931,Electric & Other Services Combined,Large accelerated filer,1231,Nasdaq
+LOW,60667,5211,Retail-Lumber & Other Building Materials Dealers,Large accelerated filer,0131,NYSE
+LRCX,707549,3559,"Special Industry Machinery, NEC",Large accelerated filer,0627,Nasdaq
+LULU,1397187,2300,Apparel & Other Finishd Prods of  Fabrics & Similar Matl,Large accelerated filer,0131,Nasdaq
+LUV,92380,4512,"Air Transportation, Scheduled",Large accelerated filer,1231,NYSE
+LVS,1300514,7011,Hotels & Motels,Large accelerated filer,1231,NYSE
+LYB,1489393,2860,Industrial Organic Chemicals,Large accelerated filer,1231,NYSE
+LYV,1335258,7900,Services-Amusement & Recreation Services,Large accelerated filer,1231,NYSE
+MA,1141391,7389,"Services-Business Services, NEC",Large accelerated filer,1231,NYSE
+MAA,912595,6798,Real Estate Investment Trusts,Large accelerated filer,1231,NYSE
+MAR,1048286,7011,Hotels & Motels,Large accelerated filer,1231,Nasdaq
+MAS,62996,3430,"Heating Equip, Except Elec & Warm Air; & Plumbing Fixtures",Large accelerated filer,1231,NYSE
+MCD,63908,5812,Retail-Eating  Places,Large accelerated filer,1231,NYSE
+MCHP,827054,3674,Semiconductors & Related Devices,Large accelerated filer,0331,"Nasdaq,Nasdaq"
+MCK,927653,5122,"Wholesale-Drugs, Proprietaries & Druggists' Sundries",Large accelerated filer,0331,NYSE
+MCO,1059556,7320,"Services-Consumer Credit Reporting, Collection Agencies",Large accelerated filer,1231,NYSE
+MDLZ,1103982,2000,Food and Kindred Products,Large accelerated filer,1231,Nasdaq
+MDT,1613103,3845,Electromedical & Electrotherapeutic Apparatus,Large accelerated filer,0424,NYSE
+MET,1099219,6311,Life Insurance,Large accelerated filer,1231,"NYSE,NYSE,NYSE,NYSE"
+META,1326801,7370,"Services-Computer Programming, Data Processing, Etc.",Large accelerated filer,1231,"Nasdaq,Nasdaq"
+MGM,789570,7011,Hotels & Motels,Large accelerated filer,1231,NYSE
+MKC,63754,2090,Miscellaneous Food Preparations & Kindred Products,Large accelerated filer,1130,"NYSE,NYSE"
+MLM,916076,1400,Mining & Quarrying of  Nonmetallic Minerals (No Fuels),Large accelerated filer,1231,NYSE
+MMM,66740,3841,Surgical & Medical Instruments & Apparatus,Large accelerated filer,1231,NYSE
+MNST,865752,2086,Bottled & Canned Soft Drinks & Carbonated Waters,Large accelerated filer,1231,Nasdaq
+MO,764180,2111,Cigarettes,Large accelerated filer,1231,NYSE
+MOS,1285785,2870,Agricultural Chemicals,Large accelerated filer,1231,NYSE
+MPC,1510295,2911,Petroleum Refining,Large accelerated filer,1231,NYSE
+MPWR,1280452,3674,Semiconductors & Related Devices,Large accelerated filer,1231,Nasdaq
+MRK,310158,2834,Pharmaceutical Preparations,Large accelerated filer,1231,NYSE
+MRNA,1682852,2836,"Biological Products, (No Diagnostic Substances)",Large accelerated filer,1231,Nasdaq
+MRSH,62709,6411,"Insurance Agents, Brokers & Service",Large accelerated filer,1231,NYSE
+MRVL,1835632,3674,Semiconductors & Related Devices,Large accelerated filer,0130,Nasdaq
+MS,895421,6211,"Security Brokers, Dealers & Flotation Companies",Large accelerated filer,1231,"NYSE,NYSE,NYSE,NYSE,NYSE,NYSE,NYSE,NYSE,NYSE,NYSE"
+MSCI,1408198,7389,"Services-Business Services, NEC",Large accelerated filer,1231,NYSE
+MSFT,789019,7372,Services-Prepackaged Software,Large accelerated filer,0630,Nasdaq
+MSI,68505,3663,Radio & Tv Broadcasting & Communications Equipment,Large accelerated filer,1231,NYSE
+MSTR,1050446,6199,Finance Services,Large accelerated filer,1231,"Nasdaq,Nasdaq,Nasdaq,Nasdaq,Nasdaq"
+MTB,36270,6022,State Commercial Banks,Large accelerated filer,1231,"NYSE,NYSE,NYSE,NYSE,NYSE"
+MTD,1037646,3826,Laboratory Analytical Instruments,Large accelerated filer,1231,NYSE
+MU,723125,3674,Semiconductors & Related Devices,Large accelerated filer,0902,Nasdaq
+NBIS,1513845,7370,"Services-Computer Programming, Data Processing, Etc.",Large accelerated filer,,Nasdaq
+NCLH,1513761,4400,Water Transportation,Large accelerated filer,1231,NYSE
+NDAQ,1120193,6200,"Security & Commodity Brokers, Dealers, Exchanges & Services",Large accelerated filer,1231,Nasdaq
+NDSN,72331,3569,"General Industrial Machinery & Equipment, NEC",Large accelerated filer,1031,Nasdaq
+NEE,753308,4911,Electric Services,Large accelerated filer,1231,"NYSE,NYSE,NYSE,NYSE,NYSE,NYSE,NYSE"
+NEM,1164727,1040,Gold and Silver Ores,Large accelerated filer,1231,"NYSE,OTC"
+NET,1477333,7372,Services-Prepackaged Software,Large accelerated filer,1231,NYSE
+NFLX,1065280,7841,Services-Video Tape Rental,Large accelerated filer,1231,Nasdaq
+NI,1111711,4931,Electric & Other Services Combined,Large accelerated filer,1231,NYSE
+NKE,320187,3021,Rubber & Plastics Footwear,Large accelerated filer,0531,NYSE
+NOC,1133421,3812,"Search, Detection, Navigation, Guidance, Aeronautical Sys",Large accelerated filer,1231,NYSE
+NOW,1373715,7372,Services-Prepackaged Software,Large accelerated filer,1231,NYSE
+NRG,1013871,4911,Electric Services,Large accelerated filer,1231,NYSE
+NSC,702165,4011,"Railroads, Line-Haul Operating",Large accelerated filer,1231,NYSE
+NTAP,1002047,3572,Computer Storage Devices,Large accelerated filer,0430,Nasdaq
+NTRS,73124,6022,State Commercial Banks,Large accelerated filer,1231,"Nasdaq,Nasdaq"
+NUE,73309,3312,"Steel Works, Blast Furnaces & Rolling Mills (Coke Ovens)",Large accelerated filer,1231,NYSE
+NVDA,1045810,3674,Semiconductors & Related Devices,Large accelerated filer,0131,Nasdaq
+NVR,906163,1531,Operative Builders,Large accelerated filer,1231,NYSE
+NWS,1564708,2711,Newspapers: Publishing or  Publishing & Printing,Large accelerated filer,0630,"Nasdaq,Nasdaq,OTC"
+NWSA,1564708,2711,Newspapers: Publishing or  Publishing & Printing,Large accelerated filer,0630,"Nasdaq,Nasdaq,OTC"
+NXPI,1413447,3674,Semiconductors & Related Devices,Large accelerated filer,1231,Nasdaq
+O,726728,6798,Real Estate Investment Trusts,Large accelerated filer,1231,NYSE
+ODFL,878927,4213,Trucking (No Local),Large accelerated filer,1231,Nasdaq
+OKE,1039684,4923,Natural Gas Transmisison & Distribution,Large accelerated filer,1231,NYSE
+OKTA,1660134,7372,Services-Prepackaged Software,Large accelerated filer,0131,Nasdaq
+OMC,29989,7311,Services-Advertising Agencies,Large accelerated filer,1231,NYSE
+ON,1097864,3674,Semiconductors & Related Devices,Large accelerated filer,1231,Nasdaq
+ORCL,1341439,7372,Services-Prepackaged Software,Large accelerated filer,0531,"NYSE,NYSE"
+ORLY,898173,5531,Retail-Auto & Home Supply Stores,Large accelerated filer,1231,Nasdaq
+OTIS,1781335,3600,Electronic & Other Electrical Equipment (No Computer Equip),Large accelerated filer,1231,NYSE
+OXY,797468,1311,Crude Petroleum & Natural Gas,Large accelerated filer,1231,"NYSE,NYSE"
+P,1474432,3572,Computer Storage Devices,Large accelerated filer,0131,NYSE
+PANW,1327567,3577,"Computer Peripheral Equipment, NEC",Large accelerated filer,0731,Nasdaq
+PAYX,723531,8700,"Services-Engineering, Accounting, Research, Management",Large accelerated filer,0531,Nasdaq
+PCAR,75362,3711,Motor Vehicles & Passenger Car Bodies,Large accelerated filer,1231,Nasdaq
+PCG,1004980,4931,Electric & Other Services Combined,Large accelerated filer,1231,"NYSE,NYSE"
+PEG,788784,4931,Electric & Other Services Combined,Large accelerated filer,1231,NYSE
+PEP,77476,2080,Beverages,Large accelerated filer,1226,Nasdaq
+PFE,78003,2834,Pharmaceutical Preparations,Large accelerated filer,1231,NYSE
+PFG,1126328,6321,Accident & Health Insurance,Large accelerated filer,1231,Nasdaq
+PG,80424,2840,"Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics",Large accelerated filer,0630,NYSE
+PGR,80661,6331,"Fire, Marine & Casualty Insurance",Large accelerated filer,1231,NYSE
+PH,76334,3490,Miscellaneous Fabricated Metal Products,Large accelerated filer,0630,NYSE
+PHM,822416,1531,Operative Builders,Large accelerated filer,1231,NYSE
+PKG,75677,2650,Paperboard Containers & Boxes,Large accelerated filer,1231,NYSE
+PLD,1045609,6798,Real Estate Investment Trusts,Large accelerated filer,1231,NYSE
+PLTR,1321655,7372,Services-Prepackaged Software,Large accelerated filer,1231,Nasdaq
+PM,1413329,2111,Cigarettes,Large accelerated filer,1231,NYSE
+PNC,713676,6021,National Commercial Banks,Large accelerated filer,1231,NYSE
+PNR,77360,3550,Special Industry Machinery (No Metalworking Machinery),Large accelerated filer,1231,NYSE
+PNW,764622,4911,Electric Services,Large accelerated filer,1231,NYSE
+PODD,1145197,3841,Surgical & Medical Instruments & Apparatus,Large accelerated filer,1231,Nasdaq
+PPG,79879,2851,"Paints, Varnishes, Lacquers, Enamels & Allied Prods",Large accelerated filer,1231,NYSE
+PPL,922224,4911,Electric Services,Large accelerated filer,1231,"NYSE,NYSE"
+PRU,1137774,6311,Life Insurance,Large accelerated filer,1231,"NYSE,NYSE,NYSE,NYSE"
+PSA,1393311,6798,Real Estate Investment Trusts,Large accelerated filer,1231,"NYSE,NYSE,NYSE,NYSE,NYSE,NYSE,NYSE,NYSE,NYSE,NYSE,NYSE,NYSE,NYSE,NYSE,NYSE,NYSE,NYSE"
+PSX,1534701,2911,Petroleum Refining,Large accelerated filer,1231,NYSE
+PTC,857005,7372,Services-Prepackaged Software,Large accelerated filer,0930,Nasdaq
+PWR,1050915,1731,Electrical Work,Large accelerated filer,1231,NYSE
+PYPL,1633917,7389,"Services-Business Services, NEC",Large accelerated filer,1231,Nasdaq
+Q,2058873,3674,Semiconductors & Related Devices,Non-accelerated filer,1231,NYSE
+QCOM,804328,3663,Radio & Tv Broadcasting & Communications Equipment,Large accelerated filer,0927,Nasdaq
+RCL,884887,4400,Water Transportation,Large accelerated filer,1231,NYSE
+RDDT,1713445,7374,Services-Computer Processing & Data Preparation,Large accelerated filer,1231,NYSE
+REG,910606,6798,Real Estate Investment Trusts,Large accelerated filer,1231,"Nasdaq,Nasdaq,Nasdaq"
+REGN,872589,2834,Pharmaceutical Preparations,Large accelerated filer,1231,Nasdaq
+RF,1281761,6021,National Commercial Banks,Large accelerated filer,1231,"NYSE,NYSE,NYSE,NYSE"
+RJF,720005,6211,"Security Brokers, Dealers & Flotation Companies",Large accelerated filer,0930,NYSE
+RKLB,1819994,3760,Guided Missiles & Space Vehicles & Parts,Large accelerated filer,1231,Nasdaq
+RKT,1805284,6162,Mortgage Bankers & Loan Correspondents,Large accelerated filer,1231,NYSE
+RL,1037038,2320,"Men's & Boys' Furnishgs, Work Clothg, & Allied Garments",Large accelerated filer,0328,NYSE
+RMD,943819,3841,Surgical & Medical Instruments & Apparatus,Large accelerated filer,0630,"NYSE,OTC"
+ROK,1024478,3829,"Measuring & Controlling Devices, NEC",Large accelerated filer,0930,NYSE
+ROL,84839,7340,Services-To Dwellings & Other Buildings,Large accelerated filer,1231,NYSE
+ROP,882835,3823,"Industrial Instruments For Measurement, Display, and Control",Large accelerated filer,1231,Nasdaq
+ROST,745732,5651,Retail-Family Clothing Stores,Large accelerated filer,0201,Nasdaq
+RSG,1060391,4953,Refuse Systems,Large accelerated filer,1231,NYSE
+RTX,101829,3724,Aircraft Engines & Engine Parts,Large accelerated filer,1231,NYSE
+RVTY,31791,3826,Laboratory Analytical Instruments,Large accelerated filer,1229,NYSE
+SBAC,1034054,6798,Real Estate Investment Trusts,Large accelerated filer,1231,Nasdaq
+SBUX,829224,5810,Retail-Eating & Drinking Places,Large accelerated filer,0928,Nasdaq
+SCHW,316709,6211,"Security Brokers, Dealers & Flotation Companies",Large accelerated filer,1231,"NYSE,NYSE,NYSE"
+SHW,89800,5200,"Retail-Building Materials, Hardware, Garden Supply",Large accelerated filer,1231,NYSE
+SJM,91419,2033,"Canned, Fruits, Veg, Preserves, Jams & Jellies",Large accelerated filer,0430,NYSE
+SKYD,2041610,4833,Television Broadcasting Stations,Large accelerated filer,1231,"NYSE,NYSE"
+SLB,87347,1389,"Oil & Gas Field Services, NEC",Large accelerated filer,1231,NYSE
+SMCI,1375365,3571,Electronic Computers,Large accelerated filer,0630,"Nasdaq,Nasdaq"
+SN,1957132,3630,Household Appliances,Large accelerated filer,1231,NYSE
+SNA,91440,3420,"Cutlery, Handtools & General Hardware",Large accelerated filer,0102,NYSE
+SNDK,2023554,3572,Computer Storage Devices,Large accelerated filer,0702,Nasdaq
+SNPS,883241,7372,Services-Prepackaged Software,Large accelerated filer,1031,Nasdaq
+SO,92122,4911,Electric Services,Large accelerated filer,1231,"NYSE,NYSE,NYSE,NYSE,NYSE,NYSE,NYSE"
+SOLV,1964738,3841,Surgical & Medical Instruments & Apparatus,Large accelerated filer,1231,NYSE
+SPG,1063761,6798,Real Estate Investment Trusts,Large accelerated filer,1231,"NYSE,NYSE"
+SPGI,64040,7320,"Services-Consumer Credit Reporting, Collection Agencies",Large accelerated filer,1231,NYSE
+SRE,1032208,4932,Gas & Other Services Combined,Large accelerated filer,1231,"NYSE,NYSE"
+STE,1757898,3842,"Orthopedic, Prosthetic & Surgical Appliances & Supplies",Large accelerated filer,0331,NYSE
+STLD,1022671,3312,"Steel Works, Blast Furnaces & Rolling Mills (Coke Ovens)",Large accelerated filer,1231,Nasdaq
+STT,93751,6022,State Commercial Banks,Large accelerated filer,1231,"NYSE,NYSE"
+STX,1137789,3572,Computer Storage Devices,Large accelerated filer,0627,Nasdaq
+STZ,16918,2080,Beverages,Large accelerated filer,0228,NYSE
+SW,2005951,2650,Paperboard Containers & Boxes,Large accelerated filer,1231,NYSE
+SWK,93556,3420,"Cutlery, Handtools & General Hardware",Large accelerated filer,0102,NYSE
+SWKS,4127,3674,Semiconductors & Related Devices,Large accelerated filer,1002,Nasdaq
+SYF,1601712,6199,Finance Services,Large accelerated filer,1231,"NYSE,NYSE,NYSE"
+SYK,310764,3841,Surgical & Medical Instruments & Apparatus,Large accelerated filer,1231,NYSE
+SYY,2134688,5140,Wholesale-Groceries & Related Products,,0627,
+T,732717,4813,Telephone Communications (No Radiotelephone),Large accelerated filer,1231,"NYSE,NYSE,NYSE,NYSE"
+TDG,1260221,3728,"Aircraft Parts & Auxiliary Equipment, NEC",Large accelerated filer,0930,NYSE
+TDY,1094285,3812,"Search, Detection, Navigation, Guidance, Aeronautical Sys",Large accelerated filer,0103,NYSE
+TEL,1385157,5065,"Wholesale-Electronic Parts & Equipment, NEC",Large accelerated filer,0925,NYSE
+TER,97210,3825,Instruments For Meas & Testing of  Electricity & Elec Signals,Large accelerated filer,1231,Nasdaq
+TFC,92230,6021,National Commercial Banks,Large accelerated filer,1231,"NYSE,NYSE,NYSE,NYSE"
+TGT,27419,5331,Retail-Variety Stores,Large accelerated filer,0201,NYSE
+TJX,109198,5651,Retail-Family Clothing Stores,Large accelerated filer,0201,NYSE
+TKO,1973266,7900,Services-Amusement & Recreation Services,Large accelerated filer,1231,NYSE
+TMO,97745,3829,"Measuring & Controlling Devices, NEC",Large accelerated filer,1231,NYSE
+TMUS,1283699,4812,Radiotelephone Communications,Large accelerated filer,1231,"Nasdaq,Nasdaq,Nasdaq,Nasdaq"
+TPL,1811074,6792,Oil Royalty Traders,Large accelerated filer,1231,NYSE
+TPR,1116132,3100,Leather & Leather Products,Large accelerated filer,0627,NYSE
+TRGP,1389170,4922,Natural Gas Transmission,Large accelerated filer,1231,NYSE
+TRMB,864749,3829,"Measuring & Controlling Devices, NEC",Large accelerated filer,0102,Nasdaq
+TROW,1113169,6282,Investment Advice,Large accelerated filer,1231,Nasdaq
+TRV,86312,6331,"Fire, Marine & Casualty Insurance",Large accelerated filer,1231,NYSE
+TSCO,916365,5200,"Retail-Building Materials, Hardware, Garden Supply",Large accelerated filer,1228,Nasdaq
+TSLA,1318605,3711,Motor Vehicles & Passenger Car Bodies,Large accelerated filer,1231,Nasdaq
+TSM,1046179,3674,Semiconductors & Related Devices,Large accelerated filer,1231,"NYSE,OTC"
+TSN,100493,2015,Poultry Slaughtering and Processing,Large accelerated filer,1003,NYSE
+TT,1466258,3822,Auto Controls For Regulating Residential & Comml Environments,Large accelerated filer,1231,NYSE
+TTWO,946581,7372,Services-Prepackaged Software,Large accelerated filer,0331,Nasdaq
+TWLO,1447669,7372,Services-Prepackaged Software,Large accelerated filer,1231,NYSE
+TXN,97476,3674,Semiconductors & Related Devices,Large accelerated filer,1231,Nasdaq
+TXT,217346,3720,Aircraft & Parts,Large accelerated filer,0102,NYSE
+TYL,860731,7372,Services-Prepackaged Software,Large accelerated filer,1231,NYSE
+UAL,100517,4512,"Air Transportation, Scheduled",Large accelerated filer,1231,Nasdaq
+UBER,1543151,7389,"Services-Business Services, NEC",Large accelerated filer,1231,NYSE
+UDR,74208,6798,Real Estate Investment Trusts,Large accelerated filer,1231,NYSE
+UHS,352915,8062,"Services-General Medical & Surgical Hospitals, NEC",Large accelerated filer,1231,NYSE
+ULTA,1403568,5990,"Retail-Retail Stores, NEC",Large accelerated filer,0130,Nasdaq
+UNH,731766,6324,Hospital & Medical Service Plans,Large accelerated filer,1231,NYSE
+UNP,100885,4011,"Railroads, Line-Haul Operating",Large accelerated filer,1231,NYSE
+UPS,1090727,4210,Trucking & Courier Services (No Air),Large accelerated filer,1231,NYSE
+URI,1067701,7359,"Services-Equipment Rental & Leasing, NEC",Large accelerated filer,1231,NYSE
+USB,36104,6021,National Commercial Banks,Large accelerated filer,1231,"NYSE,NYSE,NYSE,NYSE,NYSE,NYSE,NYSE"
+V,1403161,7389,"Services-Business Services, NEC",Large accelerated filer,0930,NYSE
+VEEV,1393052,7372,Services-Prepackaged Software,Large accelerated filer,0131,NYSE
+VICI,1705696,6798,Real Estate Investment Trusts,Large accelerated filer,1231,NYSE
+VLO,1035002,2911,Petroleum Refining,Large accelerated filer,1231,NYSE
+VLTO,1967680,3825,Instruments For Meas & Testing of  Electricity & Elec Signals,Large accelerated filer,1231,NYSE
+VMC,1396009,1400,Mining & Quarrying of  Nonmetallic Minerals (No Fuels),Large accelerated filer,1231,NYSE
+VMRK,906107,6798,Real Estate Investment Trusts,Large accelerated filer,1231,NYSE
+VRSK,1442145,7374,Services-Computer Processing & Data Preparation,Large accelerated filer,1231,Nasdaq
+VRSN,1014473,7371,Services-Computer Programming Services,Large accelerated filer,1231,Nasdaq
+VRT,1674101,3679,"Electronic Components, NEC",Large accelerated filer,1231,NYSE
+VRTX,875320,2834,Pharmaceutical Preparations,Large accelerated filer,1231,Nasdaq
+VST,1692819,4911,Electric Services,Large accelerated filer,1231,NYSE
+VTR,740260,6798,Real Estate Investment Trusts,Large accelerated filer,1231,NYSE
+VTRS,1792044,2834,Pharmaceutical Preparations,Large accelerated filer,1231,Nasdaq
+VYLR,2128626,0100,Agricultural Production-Crops,Large accelerated filer,1231,NYSE
+VZ,732712,4813,Telephone Communications (No Radiotelephone),Large accelerated filer,1231,NYSE
+WAB,943452,3743,Railroad Equipment,Large accelerated filer,1231,NYSE
+WAT,1000697,3826,Laboratory Analytical Instruments,Large accelerated filer,1231,NYSE
+WDAY,1327811,7374,Services-Computer Processing & Data Preparation,Large accelerated filer,0131,Nasdaq
+WDC,106040,3572,Computer Storage Devices,Large accelerated filer,0703,Nasdaq
+WEC,783325,4931,Electric & Other Services Combined,Large accelerated filer,1231,NYSE
+WELL,766704,6798,Real Estate Investment Trusts,Large accelerated filer,1231,NYSE
+WFC,72971,6021,National Commercial Banks,Large accelerated filer,1231,"NYSE,NYSE,NYSE,NYSE,OTC,NYSE,NYSE,NYSE"
+WM,823768,4953,Refuse Systems,Large accelerated filer,1231,NYSE
+WMB,107263,4922,Natural Gas Transmission,Large accelerated filer,1231,NYSE
+WMT,104169,5331,Retail-Variety Stores,Large accelerated filer,0131,Nasdaq
+WRB,11544,6331,"Fire, Marine & Casualty Insurance",Large accelerated filer,1231,"NYSE,NYSE,NYSE,NYSE,NYSE"
+WSM,719955,5700,"Retail-Home Furniture, Furnishings & Equipment Stores",Large accelerated filer,0131,NYSE
+WST,105770,3841,Surgical & Medical Instruments & Apparatus,Large accelerated filer,1231,NYSE
+WTW,1140536,6411,"Insurance Agents, Brokers & Service",Large accelerated filer,1231,Nasdaq
+WY,106535,6798,Real Estate Investment Trusts,Large accelerated filer,1231,NYSE
+WYNN,1174922,7011,Hotels & Motels,Large accelerated filer,1231,Nasdaq
+XEL,72903,4931,Electric & Other Services Combined,Large accelerated filer,1231,"Nasdaq,Nasdaq"
+XOM,2115436,2911,Petroleum Refining,Large accelerated filer,1231,NYSE
+XYL,1524472,3561,Pumps & Pumping Equipment,Large accelerated filer,1231,NYSE
+XYZ,1512673,7372,Services-Prepackaged Software,Large accelerated filer,1231,"NYSE,OTC"
+YUM,1041061,5812,Retail-Eating  Places,Large accelerated filer,1231,NYSE
+ZBH,1136869,3842,"Orthopedic, Prosthetic & Surgical Appliances & Supplies",Large accelerated filer,1231,NYSE
+ZBRA,877212,3560,General Industrial Machinery & Equipment,Large accelerated filer,1231,Nasdaq
+ZM,1585521,7370,"Services-Computer Programming, Data Processing, Etc.",Large accelerated filer,0131,Nasdaq
+ZTS,1555280,2834,Pharmaceutical Preparations,Large accelerated filer,1231,NYSE
