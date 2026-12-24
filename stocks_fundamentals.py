@@ -6,7 +6,7 @@ Universe: tickers in stocks_longhist/tickers.csv.  Politeness: SEC fair-access l
 import argparse, os, time, json
 import pandas as pd, requests
 
-UA = {"User-Agent": "poly-perps-recorder research (github.com/CJM007/poly-perps-recorder) chitambalaemail@gmail.com", "Accept-Encoding": "gzip, deflate"}
+UA = {"User-Agent": "Chitambala Sikazwe chitambalaemail@gmail.com", "Accept-Encoding": "gzip, deflate"}
 TAGS = """Revenues RevenueFromContractWithCustomerExcludingAssessedTax RevenueFromContractWithCustomerIncludingAssessedTax SalesRevenueNet SalesRevenueGoodsNet
 CostOfRevenue CostOfGoodsAndServicesSold GrossProfit OperatingIncomeLoss NetIncomeLoss ProfitLoss IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest
 IncomeTaxExpenseBenefit InterestExpense InterestExpenseDebt ResearchAndDevelopmentExpense SellingGeneralAndAdministrativeExpense DepreciationDepletionAndAmortization DepreciationAndAmortization
@@ -37,6 +37,7 @@ def get(url, tries=4):
     for a in range(tries):
         try:
             r = requests.get(url, headers=UA, timeout=90)
+            if r.status_code == 403 and a == 0: print('  403 body:', r.text[:200].replace(chr(10), ' '), flush=True)
             if r.status_code == 200: return r.json()
             print("  http", r.status_code, url[-30:], flush=True)
             if r.status_code == 404: return None
